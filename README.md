@@ -21,7 +21,7 @@ model when even the best chunk is below `MIN_SIMILARITY`.
 Five commands from a fresh clone to a first answer:
 
 ```bash
-git clone <your-repo-url> && cd ask-the-documents
+git clone https://github.com/SATTTTU/ask-the-documents.git && cd ask-the-documents
 python -m venv .venv && . .venv/bin/activate   # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 cp .env.example .env                            # then paste your GEMINI_API_KEY
