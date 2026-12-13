@@ -1,0 +1,202 @@
+{
+  "rows": [
+    {
+      "id": "q1",
+      "language": "en",
+      "answerable_match": true,
+      "source_match": true,
+      "facts_match": true,
+      "passed": true,
+      "answer": "Standard delivery costs 25 NIS and is free for orders above 349 NIS.",
+      "documents": [
+        "en_02_shipping_policy.md"
+      ]
+    },
+    {
+      "id": "q2",
+      "language": "en",
+      "answerable_match": true,
+      "source_match": true,
+      "facts_match": true,
+      "passed": true,
+      "answer": "Members of the Summit Club have a 30-day window to return an item.",
+      "documents": [
+        "en_03_returns_and_refunds.md",
+        "en_05_summit_club.md"
+      ]
+    },
+    {
+      "id": "q3",
+      "language": "he",
+      "answerable_match": true,
+      "source_match": true,
+      "facts_match": true,
+      "passed": true,
+      "answer": "שעות הפתיחה של סניף באר שבע ביום שלישי הן 9:30 עד 19:00.",
+      "documents": [
+        "he_01_branches_and_pickup.md"
+      ]
+    },
+    {
+      "id": "q4",
+      "language": "he",
+      "answerable_match": true,
+      "source_match": true,
+      "facts_match": true,
+      "passed": true,
+      "answer": "השכרת אוהל זוגי עולה 60 ₪ ליום, ותקופת ההשכרה המינימלית היא 2 ימים.",
+      "documents": [
+        "he_04_gear_rental.md"
+      ]
+    },
+    {
+      "id": "q5",
+      "language": "en",
+      "answerable_match": true,
+      "source_match": true,
+      "facts_match": true,
+      "passed": true,
+      "answer": "Replacing a zipper at the repair lab costs 90 NIS.",
+      "documents": [
+        "he_03_repair_lab.md"
+      ]
+    },
+    {
+      "id": "q6",
+      "language": "en",
+      "answerable_match": true,
+      "source_match": true,
+      "facts_match": true,
+      "passed": true,
+      "answer": "The provided documents do not contain information about the purchase price of the Ridgeline Aravah 2 tent.",
+      "documents": []
+    }
+  ],
+  "raw": [
+    {
+      "question": {
+        "id": "q1",
+        "language": "en",
+        "question": "How much does standard delivery cost, and from what order value is it free?",
+        "question_in_english": "How much does standard delivery cost, and from what order value is it free?",
+        "answerable": true,
+        "expected_answer": "Standard delivery costs 25 NIS. It is free for orders above 349 NIS.",
+        "source_document": "en_02_shipping_policy.md"
+      },
+      "response": {
+        "answer": "Standard delivery costs 25 NIS and is free for orders above 349 NIS.",
+        "answerable": true,
+        "sources": [
+          {
+            "document": "en_02_shipping_policy.md",
+            "passage": "Delivery inside Israel\n\nAll domestic orders are shipped from our warehouse in Yokneam by our carrier, Negev Express.\n\n### Standard delivery\n\n- Arrives within 3 to 5 business days.\n- Costs 25 NIS.\n- Free for orders above 349 NIS.\n\n### Express delivery\n\n- Arrives on the next business day.\n- The order must be placed before 13:00. Orders placed later are shipped the following business day.\n- Costs 49 NIS, regardless of order value.\n- Summit Club members at the Peak tier get express delivery for free.\n\n### Remote areas\n\nDeliveries to Eilat and the Arava region take 2 additional business days, for both standard and express delivery. There is no extra charge.\n\n### Oversized items\n\nKayaks, roof boxes and other items longer than 2 metres carry a surcharge of 120 NIS. Oversized items cannot be sent by express delivery."
+          }
+        ]
+      }
+    },
+    {
+      "question": {
+        "id": "q2",
+        "language": "en",
+        "question": "I am a Summit Club member. How many days do I have to return an item?",
+        "question_in_english": "I am a Summit Club member. How many days do I have to return an item?",
+        "answerable": true,
+        "expected_answer": "30 days from delivery. (Non-members have 14 days.)",
+        "source_document": "en_03_returns_and_refunds.md"
+      },
+      "response": {
+        "answer": "Members of the Summit Club have a 30-day window to return an item.",
+        "answerable": true,
+        "sources": [
+          {
+            "document": "en_03_returns_and_refunds.md",
+            "passage": "Return window\n\nYou can return an item for a refund within 14 days of the delivery date. Members of the Summit Club have a longer window of 30 days.\n\nThe item must be unused, clean and in its original packaging with the tags attached. We check every returned item at the warehouse before approving the refund.\n\nHow to return an item\n\n1. Open \"My Orders\" on the website and choose \"Return an item\".\n2. Print the return label, or show the QR code at any Negev Express collection point.\n3. Pack the item and hand it over within 5 days of creating the label.\n\nYou can also return an online order at any of our branches. Bring the order number."
+          },
+          {
+            "document": "en_05_summit_club.md",
+            "passage": "Tiers\n\nYour tier depends on how much you spent in the last 12 months.\n\n| Tier | Annual spend | Benefits |\n|---|---|---|\n| Base | Any | Points, birthday coupon, 30-day return window |\n| Ridge | 2,000 NIS or more | Everything in Base, plus early access to sales (24 hours before the public) |\n| Peak | 6,000 NIS or more | Everything in Ridge, plus free express delivery and 2 free rental days per year |\n\nTiers are recalculated on the first day of every month.\n\nMember prices\n\nMembers pay reduced prices for workshops and guided hikes. The reduced price is shown next to each activity."
+          }
+        ]
+      }
+    },
+    {
+      "question": {
+        "id": "q3",
+        "language": "he",
+        "question": "מה שעות הפתיחה של הסניף בבאר שבע ביום שלישי?",
+        "question_in_english": "What are the opening hours of the Be'er Sheva branch on a Tuesday?",
+        "answerable": true,
+        "expected_answer": "9:30 to 19:00. (The other two branches close at 20:00.)",
+        "source_document": "he_01_branches_and_pickup.md"
+      },
+      "response": {
+        "answer": "שעות הפתיחה של סניף באר שבע ביום שלישי הן 9:30 עד 19:00.",
+        "answerable": true,
+        "sources": [
+          {
+            "document": "he_01_branches_and_pickup.md",
+            "passage": "הסניפים שלנו\n\nלתבור ציוד שטח שלושה סניפים:\n\n| סניף | כתובת |\n|---|---|\n| חיפה | רחוב הנמל 48 |\n| תל אביב | רחוב לוינסקי 112 |\n| באר שבע | שדרות רגר 27 |\n\nשעות פתיחה\n\nסניפי חיפה ותל אביב:\n\n- ימים ראשון עד חמישי: 9:30 עד 20:00\n- יום שישי וערבי חג: 9:00 עד 14:00\n- שבת: סגור\n\nסניף באר שבע:\n\n- ימים ראשון עד חמישי: 9:30 עד 19:00\n- יום שישי וערבי חג: 9:00 עד 14:00\n- שבת: סגור\n\nבחול המועד כל הסניפים פתוחים עד 18:00.\n\nחניה\n\nבסניף חיפה יש חניה חינם לשעה הראשונה בחניון הצמוד לחנות. יש להחתים את כרטיס החניה בקופה. בסניף תל אביב אין חניה פרטית. בסניף באר שבע החניה חינם ללא הגבלת זמן."
+          }
+        ]
+      }
+    },
+    {
+      "question": {
+        "id": "q4",
+        "language": "he",
+        "question": "כמה עולה להשכיר אוהל זוגי ליום, ומה תקופת ההשכרה המינימלית?",
+        "question_in_english": "How much does it cost to rent a two-person tent per day, and what is the minimum rental period?",
+        "answerable": true,
+        "expected_answer": "60 NIS per day. The minimum rental period is 2 days.",
+        "source_document": "he_04_gear_rental.md"
+      },
+      "response": {
+        "answer": "השכרת אוהל זוגי עולה 60 ₪ ליום, ותקופת ההשכרה המינימלית היא 2 ימים.",
+        "answerable": true,
+        "sources": [
+          {
+            "document": "he_04_gear_rental.md",
+            "passage": "Introduction\n\nלא חייבים לקנות ציוד בשביל טיול אחד. בתבור אפשר להשכיר ציוד איכותי לכמה ימים.\n\nאיפה משכירים\n\nשירות ההשכרה פועל בסניפי חיפה ובאר שבע בלבד. בסניף תל אביב אין השכרת ציוד.\n\nאת הציוד יש להחזיר לסניף שממנו נלקח.\n\nמחירון\n\n| פריט | מחיר ליום |\n|---|---|\n| אוהל זוגי | 60 ₪ |\n| אוהל לארבעה אנשים | 85 ₪ |\n| תרמיל 65 ליטר | 35 ₪ |\n| שק שינה | 30 ₪ |\n| גזייה (ללא מכל גז) | 20 ₪ |\n| מקלות הליכה, זוג | 15 ₪ |\n\nתקופת ההשכרה המינימלית היא 2 ימים.\n\nהזמנה מראש\n\nיש להזמין את הציוד לפחות 48 שעות לפני מועד האיסוף, באתר או בטלפון. בחגים ובחופשת הקיץ מומלץ להזמין שבועיים מראש."
+          }
+        ]
+      }
+    },
+    {
+      "question": {
+        "id": "q5",
+        "language": "en",
+        "question": "How much does it cost to replace a zipper at the repair lab?",
+        "question_in_english": "How much does it cost to replace a zipper at the repair lab?",
+        "answerable": true,
+        "expected_answer": "90 NIS. Note: this answer exists only in a Hebrew document.",
+        "source_document": "he_03_repair_lab.md"
+      },
+      "response": {
+        "answer": "Replacing a zipper at the repair lab costs 90 NIS.",
+        "answerable": true,
+        "sources": [
+          {
+            "document": "he_03_repair_lab.md",
+            "passage": "Introduction\n\nמעבדת התיקונים של תבור נמצאת בסניף חיפה. המעבדה מתקנת ציוד מכל המותגים, גם ציוד שלא נקנה אצלנו.\n\nמה אנחנו מתקנים\n\n- רוכסנים באוהלים, בתרמילים ובשקי שינה\n- מוטות אוהל\n- איטום תפרים באוהלים\n- אבזמים ורצועות בתרמילים\n- קרעים בבד אוהל ובמעילים\n\nמחירון\n\n| תיקון | מחיר |\n|---|---|\n| החלפת רוכסן | 90 ₪ |\n| החלפת חוליה במוט אוהל | 45 ₪ |\n| איטום תפרים מחדש לאוהל זוגי | 160 ₪ |\n| החלפת אבזם בתרמיל | 30 ₪ |\n| הטלאת קרע עד 10 ס\"מ | 55 ₪ |\n\nלפני כל תיקון תקבלו הצעת מחיר. לא נתחיל בעבודה בלי אישור שלכם.\n\nמוצרים באחריות\n\nתיקון של מוצר Ridgeline שנמצא בתקופת האחריות נעשה ללא תשלום, אם התקלה מכוסה באחריות."
+          }
+        ]
+      }
+    },
+    {
+      "question": {
+        "id": "q6",
+        "language": "en",
+        "question": "What is the purchase price of the Ridgeline Aravah 2 tent?",
+        "question_in_english": "What is the purchase price of the Ridgeline Aravah 2 tent?",
+        "answerable": false,
+        "expected_answer": "The documents do not say. The system should answer that it does not know and set answerable to false.",
+        "source_document": null
+      },
+      "response": {
+        "answer": "The provided documents do not contain information about the purchase price of the Ridgeline Aravah 2 tent.",
+        "answerable": false,
+        "sources": []
+      }
+    }
+  ]
+}
